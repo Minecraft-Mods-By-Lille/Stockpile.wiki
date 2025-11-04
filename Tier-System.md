@@ -9,9 +9,9 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 
 ### **Tier 1: Bone**
 - **Level:** Wood equivalent
-- **Durability:** 80 (between wood 59 and stone 131)
-- **Speed:** 2.5F (slightly faster than wood 2.0F)
-- **Damage:** 1.5F (HIGHER than wood 0.0F - great for early combat!)
+- **Durability:** 80 (between wood and stone)
+- **Speed:** 2.5F (slightly faster than wood)
+- **Damage:** 1.5F (HIGHER than wood - great for early combat!)
 - **Enchantability:** 12
 - **Material:** **Bone Meal** (vanilla item - craft 1 bone → 3 bone meal!)
 - **Philosophy:** Very accessible early-game tool. High damage for Tier 1 but terrible durability - breaks quickly! Since you get 3 bone meal per bone, repairs are incredibly cheap!
@@ -26,8 +26,8 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 - **Speed:** 4.2F
 - **Damage:** 1.0F
 - **Enchantability:** 8
-- **Material:** Clay balls (baked into hardened clay shards)
-- **Philosophy:** Solid stone-level progression with good durability
+- **Material:** **Clay balls**
+- **Philosophy:** Solid stone-level progression with good durability. Uses accessible vanilla clay balls!
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
 
@@ -35,11 +35,11 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 
 ### **Tier 2: Crystal Glass**
 - **Level:** Stone equivalent (HIGH RISK/REWARD)
-- **Durability:** 80 (VERY LOW - same as bone!)
-- **Speed:** 8.0F (VERY FAST - same as diamond!)
+- **Durability:** 80 (VERY LOW)
+- **Speed:** 8.0F (VERY FAST)
 - **Damage:** 2.0F
-- **Enchantability:** 22 (excellent - like gold)
-- **Material:** Glass shards
+- **Enchantability:** 22 (excellent)
+- **Material:** **Glass Panes** (vanilla item)
 - **Philosophy:** High-speed mining and combat, but tools break quickly. Rewards careful play.
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
@@ -61,11 +61,12 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 
 ### **Tier 3: Obsidian Alloy (High Durability)**
 - **Level:** Iron equivalent
-- **Durability:** 420 (VERY HIGH for tier 3!)
+- **Durability:** 420 (VERY HIGH)
 - **Speed:** 5.0F (slower than copper)
 - **Damage:** 1.8F (higher than copper)
 - **Enchantability:** 9
-- **Material:** Obsidian + Iron fusion
+- **Material:** **Obsidian Alloy Ingot** (Obsidian + Iron fusion)
+- **Recipe:** 4 Obsidian + 5 Iron Ingots (crafting grid)
 - **Philosophy:** Tank tools that last longer but mine slower. Great for extended mining sessions.
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
@@ -74,12 +75,13 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 
 ### **Tier 4: Adamantine**
 - **Level:** Diamond equivalent
-- **Durability:** 1750 (better than diamond's 1561)
+- **Durability:** 1750 (better than diamond)
 - **Speed:** 8.5F
 - **Damage:** 3.2F
 - **Enchantability:** 18 (excellent)
-- **Material:** Emerald + Diamond alloy
-- **Philosophy:** Legendary fusion material combining emerald's mystic power with diamond's hardness
+- **Material:** **Adamantine Ingot** (Diamond + Iron fusion)
+- **Recipe:** 8 Diamonds + 1 Iron Ingot (crafting grid)
+- **Philosophy:** Legendary fusion material combining diamond's hardness with iron's versatility
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
 
@@ -87,13 +89,14 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 
 ### **Tier 5: Voidsteel (Balanced)**
 - **Level:** Netherite equivalent
-- **Durability:** 2100 (better than netherite's 2031)
+- **Durability:** 2100 (better than netherite)
 - **Speed:** 9.5F
 - **Damage:** 4.2F
 - **Enchantability:** 20
-- **Material:** Voidsteel ingots (void-forged metal)
+- **Material:** **Voidsteel Ingot** (Void-forged fusion)
+- **Recipe:** 4 Netherite Ingots + 4 Ender Pearls + 1 Obsidian Alloy Ingot (crafting grid)
 - **Properties:** Fire resistant
-- **Philosophy:** Mysterious void-forged metal with excellent balanced properties
+- **Philosophy:** Mysterious void-forged metal with excellent balanced properties. Combines the Nether's strength with the End's mystique!
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
 
@@ -105,9 +108,10 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 - **Speed:** 11.0F (VERY FAST!)
 - **Damage:** 3.8F (slightly lower)
 - **Enchantability:** 25 (VERY HIGH!)
-- **Material:** Netherite + Gold fusion
+- **Material:** **Starlight Steel Ingot** (Nether Star fusion)
+- **Recipe:** 4 Nether Stars + 4 Netherite Ingots + 1 Adamantine Ingot (crafting grid)
 - **Properties:** Fire resistant
-- **Philosophy:** Speed-focused tools that sacrifice some durability for incredible mining speed and enchantability
+- **Philosophy:** Speed-focused tools that sacrifice some durability for incredible mining speed and enchantability. Requires defeating multiple Withers!
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
 
@@ -119,9 +123,10 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 - **Speed:** 12.0F (EXTREMELY FAST)
 - **Damage:** 5.0F (ULTIMATE)
 - **Enchantability:** 28 (ULTIMATE)
-- **Material:** Endstone + Dragon Breath fusion
+- **Material:** **Dragonsteel Ingot** (Dragon Breath fusion)
+- **Recipe:** 4 Dragon Breath + 4 Starlight Steel Ingots + 1 Voidsteel Ingot (crafting grid)
 - **Properties:** Fire resistant
-- **Philosophy:** The ultimate material - combining End dimension materials with dragon breath for unparalleled power
+- **Philosophy:** The ultimate material - combining the power of dragon breath with the best alloys for unparalleled power. Requires defeating both the Wither AND Ender Dragon!
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
 
@@ -162,17 +167,68 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 
 ---
 
-## Material Crafting (TODO)
+## Material Crafting
 
-Future recipes will include:
-- **Bone Shard:** Craft from vanilla bones
-- **Hardened Clay Shard:** Smelt clay balls
-- **Crystal Glass Shard:** Craft from glass panes
-- **Obsidian Alloy:** Obsidian + Iron ingots in special crafting
-- **Adamantine Alloy:** Emerald + Diamond fusion
-- **Voidsteel Ingot:** Mysterious void crafting
-- **Starlight Steel Ingot:** Netherite + Gold fusion
-- **Dragonsteel Ingot:** Endstone + Dragon Breath fusion
+### Vanilla Materials (Direct Use)
+- **Bone Meal:** Craft 1 bone → 3 bone meal (vanilla recipe)
+- **Clay Balls:** Gather from water/rivers or craft from clay blocks (vanilla item)
+- **Glass Panes:** Craft from 6 glass blocks → 16 panes (vanilla recipe)
+- **Copper Ingots:** Vanilla copper (vanilla item)
+
+### Custom Alloy Recipes (Crafting Table)
+
+**Tier 3: Obsidian Alloy Ingot**
+```
+[I] [O] [I]
+[O] [I] [O]
+[I] [O] [I]
+```
+- I = Iron Ingot
+- O = Obsidian
+- Result: 1 Obsidian Alloy Ingot
+
+**Tier 4: Adamantine Ingot**
+```
+[D] [D] [D]
+[D] [I] [D]
+[D] [D] [D]
+```
+- D = Diamond
+- I = Iron Ingot
+- Result: 1 Adamantine Ingot
+
+**Tier 5: Voidsteel Ingot**
+```
+[N] [E] [N]
+[E] [O] [E]
+[N] [E] [N]
+```
+- N = Netherite Ingot
+- E = Ender Pearl
+- O = Obsidian Alloy Ingot
+- Result: 1 Voidsteel Ingot
+
+**Tier 5: Starlight Steel Ingot**
+```
+[S] [N] [S]
+[N] [A] [N]
+[S] [N] [S]
+```
+- S = Nether Star
+- N = Netherite Ingot
+- A = Adamantine Ingot
+- Result: 1 Starlight Steel Ingot
+
+**Tier 6: Dragonsteel Ingot**
+```
+[B] [S] [B]
+[S] [V] [S]
+[B] [S] [B]
+```
+- B = Dragon Breath
+- S = Starlight Steel Ingot
+- V = Voidsteel Ingot
+- Result: 1 Dragonsteel Ingot
 
 ---
 

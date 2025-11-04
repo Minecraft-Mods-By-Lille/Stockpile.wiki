@@ -13,39 +13,33 @@ This document summarizes the loot table system and advancement system implemente
 
 ### Loot Table Files Created
 
-#### 1. **village_toolsmith.json**
-- Location: `data/stockpile/loot_table/chest/`
+#### 1. **Village Toolsmith Chests**
 - Contains: Toy and Bone tier tools (swords, axes, pickaxes, shovels, hoes)
 - Rolls: 1-3 items per chest
 - Weights: Toy tools more common (8-10), Bone tools less common (4-6)
 
-#### 2. **village_weaponsmith.json**
-- Location: `data/stockpile/loot_table/chest/`
+#### 2. **Village Weaponsmith Chests**
 - Contains: Toy and Bone weapons (swords, spears) + vanilla bones
 - Rolls: 1-2 items per chest
 - Weights: Toy weapons (10-12), Bone weapons (7-8), Bones (15)
 
-#### 3. **simple_dungeon.json**
-- Location: `data/stockpile/loot_table/chest/`
+#### 3. **Simple Dungeon Chests**
 - Contains: Hardened Clay and Crystal Glass tools + crafting materials
 - Rolls: 1-4 items per chest
 - Weights: Hardened Clay (6-8), Crystal Glass (4-6), Materials (10-12)
 - Materials: Clay balls (8-16), Glass blocks (4-12)
 
-#### 4. **stronghold_library.json**
-- Location: `data/stockpile/loot_table/chest/`
+#### 4. **Stronghold Library Chests**
 - Contains: Copper and Crystal Glass tools + copper ingots
 - Rolls: 2-5 items per chest
 - Weights: Copper tools (7-10), Crystal Glass tools (6-7), Copper ingots (15, quantity 4-12)
 
-#### 5. **nether_bridge.json**
-- Location: `data/stockpile/loot_table/chest/`
+#### 5. **Nether Bridge Chests**
 - Contains: Obsidian Alloy tools + ingots and obsidian
 - Rolls: 1-3 items per chest
 - Weights: Tools (5-8), Obsidian Alloy Ingots (10, quantity 1-3), Obsidian blocks (12, quantity 4-8)
 
-#### 6. **end_city_treasure.json**
-- Location: `data/stockpile/loot_table/chest/`
+#### 6. **End City Treasure Chests**
 - Contains: Adamantine tools (including rare Paxel) + ingots
 - Rolls: 2-4 items per chest
 - Weights: Tools (5-9), Paxel (3 - very rare!), Adamantine Ingots (12, quantity 2-5), Obsidian Alloy Ingots (8, quantity 1-3)
@@ -53,85 +47,74 @@ This document summarizes the loot table system and advancement system implemente
 ## Advancements Implemented
 
 ### Material Advancements (5 total)
-Located in: `data/stockpile/advancement/recipes/`
 
-1. **obsidian_alloy_ingot.json**
-   - Title: "Hellish Alloy"
+1. **"Hellish Alloy"** - Obsidian Alloy Ingot
    - Frame: Task (normal difficulty)
    - Trigger: Obtain Obsidian Alloy Ingot
 
-2. **adamantine_ingot.json**
-   - Title: "Unbreakable Metal"
+2. **"Unbreakable Metal"** - Adamantine Ingot
    - Frame: Task
    - Trigger: Obtain Adamantine Ingot
 
-3. **voidsteel_ingot.json**
-   - Title: "Forged from the Void"
+3. **"Forged from the Void"** - Voidsteel Ingot
    - Frame: Goal (harder difficulty, purple color)
    - Trigger: Obtain Voidsteel Ingot
 
-4. **starlight_steel_ingot.json**
-   - Title: "Stellar Craftsmanship"
+4. **"Stellar Craftsmanship"** - Starlight Steel Ingot
    - Frame: Goal
    - Trigger: Obtain Starlight Steel Ingot
 
-5. **dragonsteel_ingot.json**
-   - Title: "Dragonforged"
+5. **"Dragonforged"** - Dragonsteel Ingot
    - Frame: Challenge (hardest difficulty, special icon)
    - Trigger: Obtain Dragonsteel Ingot
 
 ### Tool Crafting Advancements (5 examples)
-Located in: `data/stockpile/advancement/recipes/`
 
-1. **craft_obsidian_alloy_pickaxe.json**
-   - Title: "Mining the Nether"
-   - Parent: Obsidian Alloy Ingot advancement
+1. **"Mining the Nether"** - Craft Obsidian Alloy Pickaxe
+   - Parent: "Hellish Alloy" advancement
    - Trigger: Craft Obsidian Alloy Pickaxe
 
-2. **craft_adamantine_sword.json**
-   - Title: "Endgame Warrior"
-   - Parent: Adamantine Ingot advancement
+2. **"Endgame Warrior"** - Craft Adamantine Sword
+   - Parent: "Unbreakable Metal" advancement
    - Trigger: Craft Adamantine Sword
 
-3. **craft_voidsteel_pickaxe.json**
-   - Title: "Void Excavator"
-   - Parent: Voidsteel Ingot advancement
+3. **"Void Excavator"** - Craft Voidsteel Pickaxe
+   - Parent: "Forged from the Void" advancement
    - Frame: Goal
    - Trigger: Craft Voidsteel Pickaxe
 
-4. **craft_starlight_steel_sword.json**
-   - Title: "Starborne Blade"
-   - Parent: Starlight Steel Ingot advancement
+4. **"Starborne Blade"** - Craft Starlight Steel Sword
+   - Parent: "Stellar Craftsmanship" advancement
    - Frame: Goal
    - Trigger: Craft Starlight Steel Sword
 
-5. **craft_dragonsteel_paxel.json**
-   - Title: "Ultimate Multitool"
-   - Parent: Dragonsteel Ingot advancement
+5. **"Ultimate Multitool"** - Craft Dragonsteel Paxel
+   - Parent: "Dragonforged" advancement
    - Frame: Challenge
    - Trigger: Craft Dragonsteel Paxel
 
 ## Language File Updates
 
-Added 15 new translation entries to `assets/stockpile/lang/en_us.json`:
-- 5 ingot advancement titles and descriptions
-- 5 tool crafting advancement titles and descriptions
+Added 15 new translation entries for advancement titles and descriptions:
+- 5 material ingot advancements (titles and descriptions)
+- 5 tool crafting advancements (titles and descriptions)
+- All advancements display properly in English (en_us)
 
 ## Advancement Progression Chain
 
 The advancement system creates a logical progression:
 ```
-minecraft:story/root
-  └─> stockpile:recipes/obsidian_alloy_ingot
-      └─> stockpile:recipes/craft_obsidian_alloy_pickaxe
-  └─> stockpile:recipes/adamantine_ingot
-      └─> stockpile:recipes/craft_adamantine_sword
-  └─> stockpile:recipes/voidsteel_ingot (GOAL)
-      └─> stockpile:recipes/craft_voidsteel_pickaxe
-  └─> stockpile:recipes/starlight_steel_ingot (GOAL)
-      └─> stockpile:recipes/craft_starlight_steel_sword
-  └─> stockpile:recipes/dragonsteel_ingot (CHALLENGE)
-      └─> stockpile:recipes/craft_dragonsteel_paxel
+Minecraft Story Root
+  ├─> "Hellish Alloy" (Obsidian Alloy Ingot)
+  │   └─> "Mining the Nether" (Craft Obsidian Alloy Pickaxe)
+  ├─> "Unbreakable Metal" (Adamantine Ingot)
+  │   └─> "Endgame Warrior" (Craft Adamantine Sword)
+  ├─> "Forged from the Void" (Voidsteel Ingot) [GOAL]
+  │   └─> "Void Excavator" (Craft Voidsteel Pickaxe)
+  ├─> "Stellar Craftsmanship" (Starlight Steel Ingot) [GOAL]
+  │   └─> "Starborne Blade" (Craft Starlight Steel Sword)
+  └─> "Dragonforged" (Dragonsteel Ingot) [CHALLENGE]
+      └─> "Ultimate Multitool" (Craft Dragonsteel Paxel)
 ```
 
 ## Weight System Explanation
@@ -145,31 +128,31 @@ Weights control how likely an item is to appear in a chest:
 ## How to Add More
 
 ### To add a new loot table:
-1. Create a new JSON file in `data/stockpile/loot_table/chest/`
-2. Follow the structure with pools, rolls, entries, and weights
+1. Create a new JSON file in the mod's loot table directory
+2. Define pools with rolls, entries, and weights
 3. The loot table will automatically inject into the corresponding vanilla chest type
 
 ### To add more tool advancements:
-1. Create a new JSON file in `data/stockpile/advancement/recipes/`
-2. Set the parent to the appropriate ingot advancement
-3. Add translations to `en_us.json`
+1. Create a new advancement JSON file
+2. Set the parent to the appropriate material ingot advancement
+3. Add translations for the title and description
 4. Use appropriate frame types:
-   - `"task"`: Normal (brown icon)
-   - `"goal"`: Important (purple icon)
-   - `"challenge"`: Ultimate (gold icon with special border)
+   - **Task**: Normal difficulty (brown icon)
+   - **Goal**: Important milestone (purple icon)
+   - **Challenge**: Ultimate achievement (gold icon with special border)
 
 ## Testing Recommendations
 
-1. **Build the mod**: Run `./gradlew build`
-2. **Start development environment**: Run `./gradlew runClient`
+1. **Build the mod**: Compile using Gradle
+2. **Start development environment**: Launch the client
 3. **Test loot tables**:
-   - Use `/locate structure minecraft:village` to find villages
-   - Use `/locate structure minecraft:stronghold` for strongholds
-   - Use `/locate structure minecraft:fortress` for nether fortresses
-   - Use `/locate structure minecraft:end_city` for end cities
+   - Locate villages to find toolsmith and weaponsmith chests
+   - Find stronghold libraries for mid-tier tools
+   - Explore nether fortresses for Obsidian Alloy tools
+   - Discover end cities for Adamantine tools
    - Open chests and check for Stockpile items
 4. **Test advancements**:
-   - Use `/give @s stockpile:obsidian_alloy_ingot` (or any ingot)
+   - Obtain material ingots through crafting or commands
    - Check if advancement unlocks (top-right notification)
    - Press 'L' key to open advancement menu
    - Craft tools and verify tool advancements unlock

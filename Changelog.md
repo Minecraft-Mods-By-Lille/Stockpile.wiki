@@ -21,9 +21,9 @@ Complete Stockpile mod for Minecraft 1.21.1 with full 6-tier progression system.
 - **Tier 1**: Bone (uses vanilla bone meal)
 - **Tier 2**: Hardened Clay (balanced) & Crystal Glass (fast but fragile)
 - **Tier 3**: Copper (balanced) & Obsidian Alloy (high durability)
-- **Tier 4**: Adamantine (emerald + diamond fusion)
-- **Tier 5**: Voidsteel (balanced endgame) & Starlight Steel (ultra-fast)
-- **Tier 6**: Dragonsteel (ultimate tier)
+- **Tier 4**: Adamantine (diamond + iron fusion)
+- **Tier 5**: Voidsteel (balanced endgame) & Starlight Steel (ultra-fast, nether star-based)
+- **Tier 6**: Dragonsteel (ultimate tier, dragon breath fusion)
 
 #### Added - Recipes
 - 80+ crafting recipes for all tools and materials

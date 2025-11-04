@@ -1,4 +1,4 @@
-# StockpileWelcome to the Stockpile wiki!
+# Welcome to the Stockpile wiki!
 
 
 A Minecraft 1.21.1 NeoForge mod inspired by Silent Gear. Adds a complete tier progression system with weapons and armor for all tiers using only base game materials.
@@ -35,7 +35,7 @@ Iron-equivalent tools with unique characteristics:
 - **Obsidian Alloy** - Extra durability, slightly slower
 
 ### Tier 4: Adamantine
-Legendary tier! Combines emerald and diamond for superior performance.
+Legendary tier! Combines diamond and iron for superior performance.
 
 ### Tier 5: Voidsteel & Starlight Steel
 Netherite-equivalent endgame materials:

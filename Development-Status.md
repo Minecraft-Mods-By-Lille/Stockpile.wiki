@@ -18,7 +18,7 @@ The following outdated materials and their files have been removed:
 **Files Deleted:**
 - Model JSONs: 13 files
 - Texture placeholders: 13 files
-- Recipe JSONs: 4 files (`emerald_diamond_fusion_paxel.json`, `netherite_gold_paxel.json`, `flint_paxel.json`, `steel_paxel.json`)
+- Recipe JSONs: 4 files (old placeholder paxel recipes)
 
 ---
 
@@ -40,11 +40,12 @@ The following outdated materials and their files have been removed:
 - **Notes:** Uses `Items.BONE_MEAL` (vanilla) - no custom material item needed
 
 ### Tier 2: Hardened Clay
-- **Items:** 9 tools + 1 material (hardened_clay_shard)
+- **Items:** 9 tools (uses vanilla clay balls)
 - **Status:** ✅ Complete
-- **Models:** ✅ 12/12 (9 tools + 2 fishing rod states + material)
+- **Models:** ✅ 11/11 (9 tools + 2 fishing rod states)
 - **Recipes:** ✅ 1/1 (hardened_clay_paxel.json)
-- **Textures:** 🎨 10 placeholders ready
+- **Textures:** 🎨 9 placeholders ready
+- **Notes:** Uses `Items.CLAY_BALL` (vanilla) - no custom material item needed
 
 ### Tier 2: Crystal Glass
 - **Items:** 9 tools + 1 material (crystal_glass_shard)
@@ -161,10 +162,10 @@ All model JSON files are complete and the mod builds successfully. The only rema
 | **Crystal Glass** | Light blue, cyan, glass-like | Glass, ice |
 | **Copper** | Orange-copper, green patina | Copper block |
 | **Obsidian Alloy** | Dark purple-black, obsidian | Obsidian + iron |
-| **Adamantine** | Emerald green + diamond cyan | Emerald + diamond fusion |
+| **Adamantine** | Diamond cyan + iron gray | Diamond + iron fusion |
 | **Voidsteel** | Deep purple, dark blue/black | End-themed, void |
-| **Starlight Steel** | Gold + silver shimmer | Netherite + gold |
-| **Dragonsteel** | Purple, magenta, ender | End stone + dragon |
+| **Starlight Steel** | Bright white/silver shimmer | Nether star glow |
+| **Dragonsteel** | Purple, magenta, ender | Dragon breath + alloys |
 
 ### Tool Texture Templates (Vanilla)
 
