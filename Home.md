@@ -35,7 +35,7 @@ Iron-equivalent tools with unique characteristics:
 - **Obsidian Alloy** - Extra durability, slightly slower
 
 ### Tier 4: Adamantine
-Legendary tier! Combines diamond and iron for superior performance.
+Legendary tier! Combines emerald and diamond for superior performance.
 
 ### Tier 5: Voidsteel & Starlight Steel
 Netherite-equivalent endgame materials:

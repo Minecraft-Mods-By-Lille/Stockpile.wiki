@@ -70,9 +70,9 @@ Each material tier has a distinct visual theme based on its crafting ingredients
 - **Philosophy**: Heavy, volcanic forge aesthetic
 
 **Tier 4: Adamantine**
-- **Materials**: Diamonds + Iron Ingots
-- **Design**: Diamond cyan mixed with iron gray, legendary shimmer
-- **Philosophy**: Legendary fusion material, prestigious appearance
+- **Materials**: Diamonds + Emerald
+- **Design**: Emerald green mixed with diamond cyan, legendary shimmer
+- **Philosophy**: Legendary fusion material combining emerald's mystic power with diamond's hardness
 
 **Tier 5: Voidsteel**
 - **Materials**: Netherite + Ender Pearls + Obsidian Alloy

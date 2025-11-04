@@ -79,9 +79,9 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 - **Speed:** 8.5F
 - **Damage:** 3.2F
 - **Enchantability:** 18 (excellent)
-- **Material:** **Adamantine Ingot** (Diamond + Iron fusion)
-- **Recipe:** 8 Diamonds + 1 Iron Ingot (crafting grid)
-- **Philosophy:** Legendary fusion material combining diamond's hardness with iron's versatility
+- **Material:** **Adamantine Ingot** (Emerald + Diamond fusion)
+- **Recipe:** 8 Diamonds + 1 Emerald (crafting grid)
+- **Philosophy:** Legendary fusion material combining emerald's mystic power with diamond's hardness
 
 **Tools:** Sword, Spear, Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod, Paxel
 
@@ -190,11 +190,11 @@ The Stockpile mod features a balanced 6-tier progression system with **72 total 
 **Tier 4: Adamantine Ingot**
 ```
 [D] [D] [D]
-[D] [I] [D]
+[D] [E] [D]
 [D] [D] [D]
 ```
 - D = Diamond
-- I = Iron Ingot
+- E = Emerald
 - Result: 1 Adamantine Ingot
 
 **Tier 5: Voidsteel Ingot**

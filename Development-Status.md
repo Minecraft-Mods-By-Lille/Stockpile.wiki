@@ -162,7 +162,7 @@ All model JSON files are complete and the mod builds successfully. The only rema
 | **Crystal Glass** | Light blue, cyan, glass-like | Glass, ice |
 | **Copper** | Orange-copper, green patina | Copper block |
 | **Obsidian Alloy** | Dark purple-black, obsidian | Obsidian + iron |
-| **Adamantine** | Diamond cyan + iron gray | Diamond + iron fusion |
+| **Adamantine** | Emerald green + diamond cyan | Emerald + diamond fusion |
 | **Voidsteel** | Deep purple, dark blue/black | End-themed, void |
 | **Starlight Steel** | Bright white/silver shimmer | Nether star glow |
 | **Dragonsteel** | Purple, magenta, ender | Dragon breath + alloys |
